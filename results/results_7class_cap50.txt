@@ -1,0 +1,81 @@
+training clips: 13918 (cap per speaker: 50)
+===== praat only (7 features)
+train accuracy 0.23178617617473776
+dev accuracy 0.15454545454545454 | macro-F1 0.14669162292044519
+test accuracy 0.14603174603174604 | macro-F1 0.13063086335311197
+Spain/Americas accuracy 0.7666666666666667
+                 precision    recall  f1-score   support
+
+América central       0.11      0.16      0.13        77
+Andino-Pacífico       0.20      0.32      0.24        98
+         Caribe       0.11      0.17      0.13        96
+        Chileno       0.05      0.06      0.06        51
+         España       0.25      0.15      0.19       114
+         México       0.22      0.07      0.11       138
+    Rioplatense       0.05      0.05      0.05        56
+
+       accuracy                           0.15       630
+      macro avg       0.14      0.14      0.13       630
+   weighted avg       0.17      0.15      0.14       630
+
+clip                          true                          predicted                     
+------------------------------------------------------------------------------------------
+common_voice_es_19658537.mp3  España                        México                        
+common_voice_es_19139893.mp3  Andino-Pacífico               España                        
+common_voice_es_19609224.mp3  América central               Caribe                        
+===== mfcc only (26 features)
+train accuracy 0.31865210518752696
+dev accuracy 0.19204545454545455 | macro-F1 0.1620855053485784
+test accuracy 0.14761904761904762 | macro-F1 0.14504604787921224
+Spain/Americas accuracy 0.7476190476190476
+                 precision    recall  f1-score   support
+
+América central       0.12      0.12      0.12        77
+Andino-Pacífico       0.13      0.09      0.11        98
+         Caribe       0.09      0.09      0.09        96
+        Chileno       0.14      0.24      0.17        51
+         España       0.28      0.25      0.26       114
+         México       0.21      0.11      0.14       138
+    Rioplatense       0.09      0.20      0.12        56
+
+       accuracy                           0.15       630
+      macro avg       0.15      0.16      0.15       630
+   weighted avg       0.16      0.15      0.15       630
+
+clip                          true                          predicted                     
+------------------------------------------------------------------------------------------
+common_voice_es_19658537.mp3  España                        España                        
+common_voice_es_19139893.mp3  Andino-Pacífico               México                        
+common_voice_es_19609224.mp3  América central               América central               
+===== praat + mfcc (33 features)
+train accuracy 0.3320160942664176
+dev accuracy 0.1715909090909091 | macro-F1 0.14633814894178285
+test accuracy 0.15555555555555556 | macro-F1 0.15345775472223616
+Spain/Americas accuracy 0.7571428571428571
+                 precision    recall  f1-score   support
+
+América central       0.12      0.10      0.11        77
+Andino-Pacífico       0.20      0.17      0.19        98
+         Caribe       0.10      0.11      0.10        96
+        Chileno       0.11      0.20      0.14        51
+         España       0.28      0.21      0.24       114
+         México       0.26      0.12      0.17       138
+    Rioplatense       0.09      0.20      0.12        56
+
+       accuracy                           0.16       630
+      macro avg       0.16      0.16      0.15       630
+   weighted avg       0.18      0.16      0.16       630
+
+clip                          true                          predicted                     
+------------------------------------------------------------------------------------------
+common_voice_es_19658537.mp3  España                        México                        
+common_voice_es_19139893.mp3  Andino-Pacífico               México                        
+common_voice_es_19609224.mp3  América central               Caribe                        
+===== top features per accent (praat + mfcc)
+América central | ['pitch_mean (0.39)', 'mfcc2_mean (0.29)', 'mfcc3_std (0.26)']
+Andino-Pacífico | ['mfcc11_mean (0.21)', 'pitch_std (0.20)', 'mfcc4_std (0.19)']
+Caribe | ['F1_mean (0.31)', 'mfcc11_mean (0.26)', 'mfcc5_std (0.25)']
+Chileno | ['mfcc9_mean (0.40)', 'pitch_mean (0.28)', 'F2_std (0.19)']
+España | ['pitch_std (0.23)', 'mfcc10_mean (0.21)', 'mfcc1_std (0.18)']
+México | ['mfcc5_mean (0.44)', 'mfcc1_std (0.32)', 'pitch_mean (0.21)']
+Rioplatense | ['mfcc8_mean (0.39)', 'mfcc2_std (0.28)', 'mfcc4_std (0.27)']
